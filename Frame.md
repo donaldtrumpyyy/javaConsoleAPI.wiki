@@ -8,5 +8,5 @@
 
 ```java
 JFrame frame = new JFrame();
-Frame.setFrame(frame, "test OK", 500, 500, 0, new JLabel(), Main.version, false, null);
+Frame.setFrame(frame, "test OK", 500, 500, 0, new JLabel(), 'test OK', false, null);
 ```
